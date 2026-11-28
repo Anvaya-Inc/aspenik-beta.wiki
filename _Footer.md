@@ -1,0 +1,1 @@
+Never paste private messages, recovery words, keys or other people's details into issues or this wiki. Security problems: [report privately](https://github.com/Anvaya-Inc/aspenik-beta/security/advisories/new).
