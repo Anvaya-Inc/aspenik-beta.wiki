@@ -20,5 +20,6 @@ Aspenik is a private messenger where **your Mac is the server**, with **your own
 ## Feedback
 - **Bugs:** [open a bug report](https://github.com/Anvaya-Inc/aspenik-beta/issues/new?template=bug.yml). In the app, **Your Devices → Health → Copy details** gives safe diagnostics to paste.
 - **Ideas, or something confusing:** [share feedback](https://github.com/Anvaya-Inc/aspenik-beta/issues/new?template=feedback.yml).
+- **Private, or no GitHub account:** email **feedback@aspenik.com**.
 - **Security problems:** report them [privately](https://github.com/Anvaya-Inc/aspenik-beta/security/advisories/new), never in an issue.
 - Issues are public: **never paste private messages, recovery words, keys or other people's details.**
